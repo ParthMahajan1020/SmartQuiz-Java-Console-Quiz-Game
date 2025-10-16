@@ -1,10 +1,9 @@
 # Java Console Quiz Project
 
 ## Overview
-This is a simple **console-based Quiz application** developed in Java.  
-It demonstrates basic **Object-Oriented Programming (OOPs)** concepts such as **classes, objects, encapsulation, and ArrayLists**.
-
-The quiz allows users to answer multiple-choice questions, calculates their score, and displays the result.
+SmartQuiz is a Java-based console quiz application built using Object-Oriented Programming (OOP) concepts.
+It allows users to answer multiple-choice questions, get instant feedback, and view their final score at the end of the game.
+This project demonstrates Java classes, objects, encapsulation, arrays, and user input handling — making it ideal for beginners learning core Java development.
 
 ---
 
